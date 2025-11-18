@@ -1,0 +1,14 @@
+C:\Users\acer\Desktop\workshop-04\task5\bin\Debug\net9.0\task5.exe
+C:\Users\acer\Desktop\workshop-04\task5\bin\Debug\net9.0\task5.deps.json
+C:\Users\acer\Desktop\workshop-04\task5\bin\Debug\net9.0\task5.runtimeconfig.json
+C:\Users\acer\Desktop\workshop-04\task5\bin\Debug\net9.0\task5.dll
+C:\Users\acer\Desktop\workshop-04\task5\bin\Debug\net9.0\task5.pdb
+C:\Users\acer\Desktop\workshop-04\task5\obj\Debug\net9.0\task5.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\acer\Desktop\workshop-04\task5\obj\Debug\net9.0\task5.AssemblyInfoInputs.cache
+C:\Users\acer\Desktop\workshop-04\task5\obj\Debug\net9.0\task5.AssemblyInfo.cs
+C:\Users\acer\Desktop\workshop-04\task5\obj\Debug\net9.0\task5.csproj.CoreCompileInputs.cache
+C:\Users\acer\Desktop\workshop-04\task5\obj\Debug\net9.0\task5.dll
+C:\Users\acer\Desktop\workshop-04\task5\obj\Debug\net9.0\refint\task5.dll
+C:\Users\acer\Desktop\workshop-04\task5\obj\Debug\net9.0\task5.pdb
+C:\Users\acer\Desktop\workshop-04\task5\obj\Debug\net9.0\task5.genruntimeconfig.cache
+C:\Users\acer\Desktop\workshop-04\task5\obj\Debug\net9.0\ref\task5.dll
